@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoDelight - Chocolate Store</title>
+<style>
+
+    .card-img-top {
+        height: 220px;       /* Ensures all images have the same height */
+        object-fit: cover;   /* Prevents image distortion */
+    }
+</style>
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ================= Navbar ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#"> ChocoDelight</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Chocolates</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= Carousel ================= -->
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1200&q=80"
+                     class="d-block w-100" alt="Chocolate Banner" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Welcome to ChocoDelight</h3>
+                    <p>Indulge in the finest chocolates</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1587241321921-91a834d6d191?auto=format&fit=crop&w=1200&q=80"
+                     class="d-block w-100" alt="Dark Chocolate" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Premium Dark Chocolate</h3>
+                    <p>Rich and intense flavor</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=1200&q=80"
+                     class="d-block w-100" alt="Chocolate Truffles" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Delicious Chocolate Truffles</h3>
+                    <p>Perfect for gifting</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- ================= Products Section ================= -->
+   <!-- Our Chocolates Section -->
+<section id="products" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Our Chocolates</h2>
+        <div class="row g-4">
+
+            <!-- Dark Chocolate -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=600&q=80"
+                         class="card-img-top" alt="Dark Chocolate">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Dark Chocolate</h5>
+                        <p class="card-text">Rich and intense flavor for true chocolate lovers.</p>
+                        <p class="fw-bold text-success">₹150</p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                        <a href="#" class="btn btn-success">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Milk Chocolate -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="data:image/jpeg;base64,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"
+                         class="card-img-top" alt="Milk Chocolate">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Milk Chocolate</h5>
+                        <p class="card-text">Smooth and creamy chocolate loved by everyone.</p>
+                        <p class="fw-bold text-success">₹120</p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                        <a href="#" class="btn btn-success">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chocolate Truffles -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+                         class="card-img-top" alt="Chocolate Truffles">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Chocolate Truffles</h5>
+                        <p class="card-text">Luxurious truffles perfect for gifting and celebrations.</p>
+                        <p class="fw-bold text-success">₹250</p>
+                        <a href="#" class="btn btn-primary">Add to Cart</a>
+                        <a href="#" class="btn btn-success">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- ================= Footer ================= -->
+    <footer id="footer" class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 ChocoDelight. All Rights Reserved.</p>
+            <p class="mb-0">Contact: info@chocodelight.com | +91 98765 43210</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+</body>
+</html>
